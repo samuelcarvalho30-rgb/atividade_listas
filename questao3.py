@@ -1,4 +1,5 @@
-lista =[]
+lista =
+[]
 maior_palavra=""
 
 while True :

@@ -1,4 +1,6 @@
 lista = []
+lista 2
+lisa3=[lista, li]
 numero=int(input("diga aquatidade de numeros:"))
 for l in range(numero):
     numeros= int( input("digite o numero:"))
