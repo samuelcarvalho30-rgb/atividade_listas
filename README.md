@@ -1,1 +1,1 @@
-#Feita por samuel e maria clara
+# Atividade Feita por Samuel e Maria Clara
